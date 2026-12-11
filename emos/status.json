@@ -1,15 +1,15 @@
 {
   "snapshot": {
-    "at": "2026-12-10T03:54:52.000Z",
+    "at": "2026-12-11T06:22:46.562Z",
     "user_id": "eJ3ZV2P9Ks",
     "username": "returnperiod",
-    "carrot": 171,
+    "carrot": 183,
     "realm": "筑基中期",
     "is_viewing": true,
     "invite_remaining": 0,
     "invite_count": 0,
     "slot_remaining": 2,
-    "is_can_upload": false,
+    "is_can_upload": true,
     "must_otp": false,
     "server_video": "https://video.emos.best",
     "telegram_bound": true,
