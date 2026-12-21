@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-20T05:39:08.042Z",
+  "at": "2026-12-21T06:18:24.211Z",
   "user_id": "eJ3ZV2P9Ks",
   "username": "returnperiod",
-  "carrot": 209,
+  "carrot": 213,
   "realm": "筑基中期",
   "is_viewing": true,
   "invite_remaining": 0,
@@ -19,11 +19,11 @@
     "ip": "14.136.69.242"
   },
   "last_sign": {
-    "at": "2026-12-20T05:39:08.042Z",
+    "at": "2026-12-21T06:18:24.211Z",
     "sign": "signed",
     "earn_point": 2,
-    "continuous_days": 44,
-    "carrot": 209,
+    "continuous_days": 45,
+    "carrot": 213,
     "is_viewing": true,
     "invite_remaining": 0
   }
